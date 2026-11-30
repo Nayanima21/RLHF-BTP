@@ -1,0 +1,3 @@
+model,split,num_requested,num_evaluated,num_strict_valid,valid_ratio,hit@1,hit@3,ndcg@3,valid_only_hit@1,valid_only_hit@3,valid_only_ndcg@3,diversity@3,explainability,predictions_file
+sft,valid,100,100,100,1.0,0.2,0.41,0.3167836778214312,0.2,0.41,0.3167836778214312,,,C:\Users\Others\Desktop\reclaif\git_folder\RLHF-BTP\beauty_eval_results_4\sft_valid_predictions.jsonl
+base,valid,100,100,0,0.0,0.14,0.35,0.2633301655000041,,,,,,C:\Users\Others\Desktop\reclaif\git_folder\RLHF-BTP\beauty_eval_results_4\base_valid_predictions.jsonl

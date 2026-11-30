@@ -1,0 +1,36 @@
+[
+  {
+    "model": "sft",
+    "split": "valid",
+    "num_requested": 100,
+    "num_evaluated": 100,
+    "num_strict_valid": 100,
+    "valid_ratio": 1.0,
+    "hit@1": 0.2,
+    "hit@3": 0.41,
+    "ndcg@3": 0.3167836778214312,
+    "valid_only_hit@1": 0.2,
+    "valid_only_hit@3": 0.41,
+    "valid_only_ndcg@3": 0.3167836778214312,
+    "diversity@3": null,
+    "explainability": null,
+    "predictions_file": "C:\\Users\\Others\\Desktop\\reclaif\\git_folder\\RLHF-BTP\\beauty_eval_results_4\\sft_valid_predictions.jsonl"
+  },
+  {
+    "model": "base",
+    "split": "valid",
+    "num_requested": 100,
+    "num_evaluated": 100,
+    "num_strict_valid": 0,
+    "valid_ratio": 0.0,
+    "hit@1": 0.14,
+    "hit@3": 0.35,
+    "ndcg@3": 0.2633301655000041,
+    "valid_only_hit@1": null,
+    "valid_only_hit@3": null,
+    "valid_only_ndcg@3": null,
+    "diversity@3": null,
+    "explainability": null,
+    "predictions_file": "C:\\Users\\Others\\Desktop\\reclaif\\git_folder\\RLHF-BTP\\beauty_eval_results_4\\base_valid_predictions.jsonl"
+  }
+]

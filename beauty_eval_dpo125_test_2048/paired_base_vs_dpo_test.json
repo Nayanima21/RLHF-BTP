@@ -33,9 +33,9 @@
     },
     "NDCG@3": {
       "paired_scored": 253,
-      "base_mean": 0.20816613873518108,
-      "dpo_mean": 0.31610802622812384,
-      "dpo_minus_base": 0.10794188749294299,
+      "base_mean": 0.20816613873518106,
+      "dpo_mean": 0.316108026228124,
+      "dpo_minus_base": 0.10794188749294298,
       "dpo_wins": 85,
       "base_wins": 45,
       "ties": 123,
@@ -45,24 +45,30 @@
       ]
     },
     "Diversity@3": {
-      "paired_scored": 0,
-      "base_mean": null,
-      "dpo_mean": null,
-      "dpo_minus_base": null,
-      "dpo_wins": 0,
-      "base_wins": 0,
-      "ties": 0,
-      "bootstrap_95pct_CI": null
+      "paired_scored": 248,
+      "base_mean": 0.7150439092583453,
+      "dpo_mean": 0.6771749358542732,
+      "dpo_minus_base": -0.03786897340407217,
+      "dpo_wins": 90,
+      "base_wins": 153,
+      "ties": 5,
+      "bootstrap_95pct_CI": [
+        -0.05022072550749069,
+        -0.025054883813043632
+      ]
     },
     "Explainability": {
-      "paired_scored": 0,
-      "base_mean": null,
-      "dpo_mean": null,
-      "dpo_minus_base": null,
-      "dpo_wins": 0,
-      "base_wins": 0,
-      "ties": 0,
-      "bootstrap_95pct_CI": null
+      "paired_scored": 253,
+      "base_mean": 17.26482213438735,
+      "dpo_mean": 37.15415019762846,
+      "dpo_minus_base": 19.889328063241106,
+      "dpo_wins": 225,
+      "base_wins": 10,
+      "ties": 18,
+      "bootstrap_95pct_CI": [
+        18.276679841897234,
+        21.434782608695652
+      ]
     },
     "strict_hit@1": {
       "paired_scored": 253,
@@ -80,14 +86,14 @@
     "strict_ndcg@3": {
       "paired_scored": 253,
       "base_mean": 0.01684529449463603,
-      "dpo_mean": 0.3076853789808059,
-      "dpo_minus_base": 0.29084008448616994,
+      "dpo_mean": 0.30768537898080606,
+      "dpo_minus_base": 0.29084008448617,
       "dpo_wins": 106,
       "base_wins": 5,
       "ties": 142,
       "bootstrap_95pct_CI": [
-        0.24063420782044298,
-        0.3418934768774749
+        0.24063420782044292,
+        0.3418934768774751
       ]
     }
   }

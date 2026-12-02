@@ -33,36 +33,42 @@
     },
     "NDCG@3": {
       "paired_scored": 253,
-      "base_mean": 0.20816613873518108,
-      "sft_mean": 0.3195430864906873,
-      "sft_minus_base": 0.1113769477555064,
+      "base_mean": 0.20816613873518106,
+      "sft_mean": 0.31954308649068747,
+      "sft_minus_base": 0.11137694775550638,
       "sft_wins": 85,
       "base_wins": 44,
       "ties": 124,
       "bootstrap_95pct_CI": [
-        0.049594616713721985,
-        0.17489930760869807
+        0.04959461671372198,
+        0.17489930760869804
       ]
     },
     "Diversity@3": {
-      "paired_scored": 0,
-      "base_mean": null,
-      "sft_mean": null,
-      "sft_minus_base": null,
-      "sft_wins": 0,
-      "base_wins": 0,
-      "ties": 0,
-      "bootstrap_95pct_CI": null
+      "paired_scored": 248,
+      "base_mean": 0.7150439092583453,
+      "sft_mean": 0.6764080536801118,
+      "sft_minus_base": -0.03863585557823352,
+      "sft_wins": 92,
+      "base_wins": 151,
+      "ties": 5,
+      "bootstrap_95pct_CI": [
+        -0.0510586526849481,
+        -0.025681237311744366
+      ]
     },
     "Explainability": {
-      "paired_scored": 0,
-      "base_mean": null,
-      "sft_mean": null,
-      "sft_minus_base": null,
-      "sft_wins": 0,
-      "base_wins": 0,
-      "ties": 0,
-      "bootstrap_95pct_CI": null
+      "paired_scored": 253,
+      "base_mean": 17.26482213438735,
+      "sft_mean": 36.91699604743083,
+      "sft_minus_base": 19.652173913043477,
+      "sft_wins": 223,
+      "base_wins": 10,
+      "ties": 20,
+      "bootstrap_95pct_CI": [
+        18.035573122529645,
+        21.304347826086957
+      ]
     },
     "strict_hit@1": {
       "paired_scored": 253,
@@ -80,14 +86,14 @@
     "strict_ndcg@3": {
       "paired_scored": 253,
       "base_mean": 0.01684529449463603,
-      "sft_mean": 0.30665036116601174,
-      "sft_minus_base": 0.2898050666713758,
+      "sft_mean": 0.3066503611660119,
+      "sft_minus_base": 0.2898050666713759,
       "sft_wins": 106,
       "base_wins": 5,
       "ties": 142,
       "bootstrap_95pct_CI": [
-        0.23969294105025687,
-        0.3412822169254698
+        0.23969294105025685,
+        0.34128221692547006
       ]
     }
   }

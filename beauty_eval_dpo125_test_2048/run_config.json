@@ -27,8 +27,8 @@
   "judge_product_chars": 220,
   "judge_rubric_version": "v1_history_grounding",
   "quantization": "nf4_fp16_4bit",
-  "sft_adapter": "C:\\Users\\Others\\Desktop\\reclaif\\mistral_beauty_sft_out4\\checkpoint-50",
+  "sft_adapter": "/kaggle/working/adapters/sft",
   "sft_adapter_config_sha256": "5bff0929530410975ac091ac341c7f4b1ef9ab9da67805268909c943c40e4b86",
-  "dpo_adapter": "C:\\Users\\Others\\Desktop\\reclaif\\dpo1_all_weighted\\trainer_state\\checkpoint-125\\policy",
+  "dpo_adapter": "/kaggle/working/adapters/dpo",
   "dpo_adapter_config_sha256": "6fdbcf3b33be2aada88c19be91c40218ff6399871812d40ced328d78be13b206"
 }

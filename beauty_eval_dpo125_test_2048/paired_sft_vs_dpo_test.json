@@ -1,0 +1,94 @@
+{
+  "split": "test",
+  "left": "sft",
+  "right": "dpo",
+  "paired_examples": 253,
+  "eligible_examples": 253,
+  "metrics": {
+    "ValidRatio": {
+      "paired_scored": 253,
+      "sft_mean": 0.932806324110672,
+      "dpo_mean": 0.9446640316205533,
+      "dpo_minus_sft": 0.011857707509881422,
+      "dpo_wins": 4,
+      "sft_wins": 1,
+      "ties": 248,
+      "bootstrap_95pct_CI": [
+        -0.003952569169960474,
+        0.03162055335968379
+      ]
+    },
+    "Hit@1": {
+      "paired_scored": 253,
+      "sft_mean": 0.16600790513833993,
+      "dpo_mean": 0.16205533596837945,
+      "dpo_minus_sft": -0.003952569169960474,
+      "dpo_wins": 0,
+      "sft_wins": 1,
+      "ties": 252,
+      "bootstrap_95pct_CI": [
+        -0.011857707509881422,
+        0.0
+      ]
+    },
+    "NDCG@3": {
+      "paired_scored": 253,
+      "sft_mean": 0.3195430864906873,
+      "dpo_mean": 0.31610802622812384,
+      "dpo_minus_sft": -0.003435060262563409,
+      "dpo_wins": 5,
+      "sft_wins": 5,
+      "ties": 243,
+      "bootstrap_95pct_CI": [
+        -0.016327785587238963,
+        0.007998889384528973
+      ]
+    },
+    "Diversity@3": {
+      "paired_scored": 0,
+      "sft_mean": null,
+      "dpo_mean": null,
+      "dpo_minus_sft": null,
+      "dpo_wins": 0,
+      "sft_wins": 0,
+      "ties": 0,
+      "bootstrap_95pct_CI": null
+    },
+    "Explainability": {
+      "paired_scored": 0,
+      "sft_mean": null,
+      "dpo_mean": null,
+      "dpo_minus_sft": null,
+      "dpo_wins": 0,
+      "sft_wins": 0,
+      "ties": 0,
+      "bootstrap_95pct_CI": null
+    },
+    "strict_hit@1": {
+      "paired_scored": 253,
+      "sft_mean": 0.15810276679841898,
+      "dpo_mean": 0.15810276679841898,
+      "dpo_minus_sft": 0.0,
+      "dpo_wins": 1,
+      "sft_wins": 1,
+      "ties": 251,
+      "bootstrap_95pct_CI": [
+        -0.011857707509881422,
+        0.011857707509881422
+      ]
+    },
+    "strict_ndcg@3": {
+      "paired_scored": 253,
+      "sft_mean": 0.30665036116601174,
+      "dpo_mean": 0.3076853789808059,
+      "dpo_minus_sft": 0.0010350178147941307,
+      "dpo_wins": 6,
+      "sft_wins": 5,
+      "ties": 242,
+      "bootstrap_95pct_CI": [
+        -0.013316483187464595,
+        0.01684529449463603
+      ]
+    }
+  }
+}

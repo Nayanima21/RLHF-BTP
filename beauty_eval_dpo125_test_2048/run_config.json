@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "prompt_file_sha256": "96744ed0a5ef16f1095010b2f06d4fdfe0f733c2ade4333b319be196813ff4b8",
+  "base_model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "models": [
+    "base",
+    "sft",
+    "dpo"
+  ],
+  "splits": [
+    "test"
+  ],
+  "max_examples": 0,
+  "max_seq_tokens": 16384,
+  "max_new_tokens": 2048,
+  "seed": 42,
+  "strict_extra": true,
+  "diversity_enabled": true,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "explainability_enabled": true,
+  "judge_model": "gemma4:31b",
+  "judge_url": "http://localhost:11434/api/generate",
+  "judge_num_predict": 1024,
+  "judge_num_ctx": 8192,
+  "judge_history_items": 5,
+  "judge_review_chars": 420,
+  "judge_product_chars": 220,
+  "judge_rubric_version": "v1_history_grounding",
+  "quantization": "nf4_fp16_4bit",
+  "sft_adapter": "C:\\Users\\Others\\Desktop\\reclaif\\mistral_beauty_sft_out4\\checkpoint-50",
+  "sft_adapter_config_sha256": "5bff0929530410975ac091ac341c7f4b1ef9ab9da67805268909c943c40e4b86",
+  "dpo_adapter": "C:\\Users\\Others\\Desktop\\reclaif\\dpo1_all_weighted\\trainer_state\\checkpoint-125\\policy",
+  "dpo_adapter_config_sha256": "6fdbcf3b33be2aada88c19be91c40218ff6399871812d40ced328d78be13b206"
+}

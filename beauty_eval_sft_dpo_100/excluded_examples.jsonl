@@ -1,8 +1,0 @@
-{"split": "valid", "query_id": 2032, "reason": "over_max_input_tokens", "input_tokens": 7601}
-{"split": "valid", "query_id": 2035, "reason": "over_max_input_tokens", "input_tokens": 7996}
-{"split": "valid", "query_id": 2036, "reason": "over_max_input_tokens", "input_tokens": 10286}
-{"split": "valid", "query_id": 2066, "reason": "over_max_input_tokens", "input_tokens": 7812}
-{"split": "valid", "query_id": 2093, "reason": "over_max_input_tokens", "input_tokens": 8402}
-{"split": "valid", "query_id": 2106, "reason": "over_max_input_tokens", "input_tokens": 7150}
-{"split": "valid", "query_id": 2109, "reason": "over_max_input_tokens", "input_tokens": 7238}
-{"split": "valid", "query_id": 2113, "reason": "over_max_input_tokens", "input_tokens": 7264}

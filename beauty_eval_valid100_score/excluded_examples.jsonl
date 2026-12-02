@@ -1,0 +1,8 @@
+{"split": "valid", "query_id": 2032, "reason": "exceeds_combined_sequence_budget", "input_tokens": 7601, "reserved_output_tokens": 512}
+{"split": "valid", "query_id": 2035, "reason": "exceeds_combined_sequence_budget", "input_tokens": 7996, "reserved_output_tokens": 512}
+{"split": "valid", "query_id": 2036, "reason": "exceeds_combined_sequence_budget", "input_tokens": 10286, "reserved_output_tokens": 512}
+{"split": "valid", "query_id": 2066, "reason": "exceeds_combined_sequence_budget", "input_tokens": 7812, "reserved_output_tokens": 512}
+{"split": "valid", "query_id": 2093, "reason": "exceeds_combined_sequence_budget", "input_tokens": 8402, "reserved_output_tokens": 512}
+{"split": "valid", "query_id": 2106, "reason": "exceeds_combined_sequence_budget", "input_tokens": 7150, "reserved_output_tokens": 512}
+{"split": "valid", "query_id": 2109, "reason": "exceeds_combined_sequence_budget", "input_tokens": 7238, "reserved_output_tokens": 512}
+{"split": "valid", "query_id": 2113, "reason": "exceeds_combined_sequence_budget", "input_tokens": 7264, "reserved_output_tokens": 512}

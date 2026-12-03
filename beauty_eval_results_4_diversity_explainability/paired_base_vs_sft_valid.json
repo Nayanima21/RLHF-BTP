@@ -1,0 +1,100 @@
+{
+  "split": "valid",
+  "left": "base",
+  "right": "sft",
+  "paired_examples": 100,
+  "eligible_examples": 100,
+  "metrics": {
+    "ValidRatio": {
+      "paired_scored": 100,
+      "base_mean": 0.0,
+      "sft_mean": 1.0,
+      "sft_minus_base": 1.0,
+      "sft_wins": 100,
+      "base_wins": 0,
+      "ties": 0,
+      "bootstrap_95pct_CI": [
+        1.0,
+        1.0
+      ]
+    },
+    "Hit@1": {
+      "paired_scored": 100,
+      "base_mean": 0.14,
+      "sft_mean": 0.2,
+      "sft_minus_base": 0.06,
+      "sft_wins": 16,
+      "base_wins": 10,
+      "ties": 74,
+      "bootstrap_95pct_CI": [
+        -0.04,
+        0.16
+      ]
+    },
+    "NDCG@3": {
+      "paired_scored": 100,
+      "base_mean": 0.26333016550000404,
+      "sft_mean": 0.3167836778214312,
+      "sft_minus_base": 0.05345351232142712,
+      "sft_wins": 30,
+      "base_wins": 24,
+      "ties": 46,
+      "bootstrap_95pct_CI": [
+        -0.05416508275000202,
+        0.15392789260714373
+      ]
+    },
+    "Diversity@3": {
+      "paired_scored": 98,
+      "base_mean": 0.7312228646659543,
+      "sft_mean": 0.6557648736290995,
+      "sft_minus_base": -0.07545799103685477,
+      "sft_wins": 22,
+      "base_wins": 73,
+      "ties": 3,
+      "bootstrap_95pct_CI": [
+        -0.10111794353074646,
+        -0.05093166769068732
+      ]
+    },
+    "Explainability": {
+      "paired_scored": 100,
+      "base_mean": 6.88,
+      "sft_mean": 38.45,
+      "sft_minus_base": 31.57,
+      "sft_wins": 100,
+      "base_wins": 0,
+      "ties": 0,
+      "bootstrap_95pct_CI": [
+        29.38,
+        33.66
+      ]
+    },
+    "strict_hit@1": {
+      "paired_scored": 100,
+      "base_mean": 0.0,
+      "sft_mean": 0.2,
+      "sft_minus_base": 0.2,
+      "sft_wins": 20,
+      "base_wins": 0,
+      "ties": 80,
+      "bootstrap_95pct_CI": [
+        0.12,
+        0.29
+      ]
+    },
+    "strict_ndcg@3": {
+      "paired_scored": 100,
+      "base_mean": 0.0,
+      "sft_mean": 0.3167836778214312,
+      "sft_minus_base": 0.3167836778214312,
+      "sft_wins": 41,
+      "base_wins": 0,
+      "ties": 59,
+      "bootstrap_95pct_CI": [
+        0.23916508275000203,
+        0.39940227289286034
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "prompt_file_sha256": "96744ed0a5ef16f1095010b2f06d4fdfe0f733c2ade4333b319be196813ff4b8",
+  "base_model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "models": [
+    "base",
+    "sft"
+  ],
+  "splits": [
+    "valid"
+  ],
+  "max_examples": 100,
+  "max_seq_tokens": 1000000,
+  "max_new_tokens": 512,
+  "seed": 42,
+  "strict_extra": true,
+  "diversity_enabled": true,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "explainability_enabled": true,
+  "judge_model": "gemma4:31b",
+  "judge_url": "http://localhost:11434/api/generate",
+  "judge_num_predict": 1024,
+  "judge_num_ctx": 8192,
+  "judge_history_items": 5,
+  "judge_review_chars": 420,
+  "judge_product_chars": 220,
+  "judge_rubric_version": "v1_history_grounding",
+  "quantization": "nf4_fp16_4bit",
+  "sft_adapter": "/kaggle/working/adapters/sft",
+  "sft_adapter_config_sha256": "adad33c651bbf344236573886501e7131075cb28a45894959dc37046afed0cbb"
+}

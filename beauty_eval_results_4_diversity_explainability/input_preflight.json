@@ -1,0 +1,10 @@
+{
+  "valid": {
+    "source_rows": 253,
+    "requested_rows": 100,
+    "eligible_rows": 100,
+    "excluded_rows": 0,
+    "min_input_tokens": 2246,
+    "max_input_tokens": 10286
+  }
+}

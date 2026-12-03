@@ -1,0 +1,42 @@
+[
+  {
+    "model": "base",
+    "split": "valid",
+    "requested_eligible": 100,
+    "num_evaluated": 100,
+    "num_valid": 0,
+    "ValidRatio": 0.0,
+    "Hit@1": 0.14,
+    "NDCG@3": 0.26333016550000404,
+    "Diversity@3": 0.7312228646659543,
+    "Explainability": 6.88,
+    "hit@3": 0.35,
+    "strict_hit@1": 0.0,
+    "strict_ndcg@3": 0.0,
+    "strict_hit@3": 0.0,
+    "diversity_scored": 98,
+    "explainability_scored": 100,
+    "explainability_errors": 0,
+    "missing_json_eos": 100
+  },
+  {
+    "model": "sft",
+    "split": "valid",
+    "requested_eligible": 100,
+    "num_evaluated": 100,
+    "num_valid": 100,
+    "ValidRatio": 1.0,
+    "Hit@1": 0.2,
+    "NDCG@3": 0.3167836778214312,
+    "Diversity@3": 0.6571157707895052,
+    "Explainability": 38.45,
+    "hit@3": 0.41,
+    "strict_hit@1": 0.2,
+    "strict_ndcg@3": 0.3167836778214312,
+    "strict_hit@3": 0.41,
+    "diversity_scored": 100,
+    "explainability_scored": 100,
+    "explainability_errors": 0,
+    "missing_json_eos": 100
+  }
+]

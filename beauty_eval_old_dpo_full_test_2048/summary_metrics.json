@@ -1,0 +1,22 @@
+[
+  {
+    "model": "dpo",
+    "split": "test",
+    "requested_eligible": 253,
+    "num_evaluated": 253,
+    "num_valid": 243,
+    "ValidRatio": 0.9604743083003953,
+    "Hit@1": 0.17391304347826086,
+    "NDCG@3": 0.31163794815076634,
+    "Diversity@3": 0.6785348548905311,
+    "Explainability": 37.391304347826086,
+    "hit@3": 0.41106719367588934,
+    "strict_hit@1": 0.16996047430830039,
+    "strict_ndcg@3": 0.30519158548842856,
+    "strict_hit@3": 0.4031620553359684,
+    "diversity_scored": 253,
+    "explainability_scored": 253,
+    "explainability_errors": 0,
+    "missing_json_eos": 0
+  }
+]

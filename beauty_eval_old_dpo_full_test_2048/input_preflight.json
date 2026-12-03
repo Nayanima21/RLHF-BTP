@@ -1,0 +1,10 @@
+{
+  "test": {
+    "source_rows": 253,
+    "requested_rows": 253,
+    "eligible_rows": 253,
+    "excluded_rows": 0,
+    "min_input_tokens": 2407,
+    "max_input_tokens": 13520
+  }
+}
